@@ -1,0 +1,42 @@
+```
+# Dependencies
+node_modules/
+
+# Build artifacts
+build/
+dist/
+*.node
+
+# Database
+bigtree-crm/bigtree_crm.db
+
+# Package lock
+package-lock.json
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+*.env.*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Temporary files
+*.tmp
+*.temp
+```
